@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "267048386740",
+    "project_id": "vmsapp-1234",
+    "storage_bucket": "vmsapp-1234.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:267048386740:android:82f9d5d2f81909eb89d7e1",
+        "android_client_info": {
+          "package_name": "com.example.vmsmobileapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXp76QIQm4OdflNVLRKJZ6NZo5x4AgqTg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
